@@ -1,0 +1,32 @@
+[
+    {
+        "id": "SV001",
+        "name": "Nguyen Van A",
+        "major": "IT",
+        "gpa": 3.2
+    },
+    {
+        "id": "SV002",
+        "name": "Tran Thi B",
+        "major": "Business",
+        "gpa": 3.5
+    },
+    {
+        "id": "SV003",
+        "name": "Le Van C",
+        "major": "IT",
+        "gpa": 2.9
+    },
+    {
+        "id": "SV004",
+        "name": "Pham My D",
+        "major": "Design",
+        "gpa": 3.8
+    },
+    {
+        "id": "SV005",
+        "name": "Do Duy E",
+        "major": "IT",
+        "gpa": 3.1
+    }
+]
